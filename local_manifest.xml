@@ -7,13 +7,13 @@
 <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
     
 <!-- Device Sources -->
-<project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="grim" revision="17.2" />
-<project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="grim" revision="17" />
-<project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tnf" revision="16-newfw" />
+<project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="grim" revision="lineage-24.0" />
+<project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="grim" revision="17-newfw" />
+<project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tnf" revision="17-newfw" />
 
 
 <!-- LOS Hardware Stuff -->
-<project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="grim" revision="seventeen-qpr2" />
+<project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="grim" revision="seventeen" />
 <remove-project path="hardware/qcom-caf/common" />
 <project path="hardware/qcom-caf/common" name="hardware_qcom-caf_common" groups="qcom" remote="tnf" revision="16" >
     <!-- add guard for AOSP hardware/qcom dir -->

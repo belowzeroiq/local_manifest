@@ -7,7 +7,7 @@
 <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
     
 <!-- Device Sources -->
-<project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="grim" revision="17" />
+<project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="grim" revision="17.2" />
 <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="grim" revision="17" />
 <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tnf" revision="16-newfw" />
 
@@ -58,7 +58,7 @@
 <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tnf" revision="lineage-24.0" />
 
 <!-- HALS -->
-<project path="hardware/qcom-caf/sm6225" name="hardware_qcom-caf_sm6225" remote="grim" revision="17" />
+<project path="hardware/qcom-caf/sm6225" name="hardware_qcom-caf_sm6225" remote="grim" revision="main" />
 
 <!-- Dolby & MiCam -->
 <project path="hardware/dolby" name="android_hardware_dolby" remote="tnf" revision="lunaris" />
